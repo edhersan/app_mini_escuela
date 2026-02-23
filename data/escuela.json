@@ -1,0 +1,201 @@
+{
+    "estudiantes": [
+        {
+            "nombre": "Juan Pérez",
+            "documento": "1001",
+            "grupo": "A",
+            "nota": 4.5
+        },
+        {
+            "nombre": "María Gómez",
+            "documento": "1002",
+            "grupo": "A",
+            "nota": 3.2
+        },
+        {
+            "nombre": "Carlos López",
+            "documento": "1003",
+            "grupo": "B",
+            "nota": 2.8
+        },
+        {
+            "nombre": "Ana Rodríguez",
+            "documento": "1004",
+            "grupo": "A",
+            "nota": 4.9
+        },
+        {
+            "nombre": "Luis Martínez",
+            "documento": "1005",
+            "grupo": "C",
+            "nota": 1.7
+        },
+        {
+            "nombre": "Sofía Hernández",
+            "documento": "1006",
+            "grupo": "B",
+            "nota": 3.8
+        },
+        {
+            "nombre": "Diego Torres",
+            "documento": "1007",
+            "grupo": "A",
+            "nota": 2.5
+        },
+        {
+            "nombre": "Lucía Ramírez",
+            "documento": "1008",
+            "grupo": "C",
+            "nota": 4.1
+        },
+        {
+            "nombre": "Jorge Sánchez",
+            "documento": "1009",
+            "grupo": "B",
+            "nota": 3.0
+        },
+        {
+            "nombre": "Valentina Castro",
+            "documento": "1010",
+            "grupo": "A",
+            "nota": 4.0
+        },
+        {
+            "nombre": "Andrés Romero",
+            "documento": "1011",
+            "grupo": "C",
+            "nota": 2.9
+        },
+        {
+            "nombre": "Camila Ortiz",
+            "documento": "1012",
+            "grupo": "B",
+            "nota": 3.6
+        },
+        {
+            "nombre": "Felipe Vega",
+            "documento": "1013",
+            "grupo": "A",
+            "nota": 1.8
+        },
+        {
+            "nombre": "Paula Duarte",
+            "documento": "1014",
+            "grupo": "C",
+            "nota": 4.7
+        },
+        {
+            "nombre": "Santiago Ríos",
+            "documento": "1015",
+            "grupo": "B",
+            "nota": 2.3
+        },
+        {
+            "nombre": "Daniela Morales",
+            "documento": "1016",
+            "grupo": "A",
+            "nota": 3.9
+        },
+        {
+            "nombre": "Miguel Navarro",
+            "documento": "1017",
+            "grupo": "C",
+            "nota": 2.0
+        },
+        {
+            "nombre": "Laura Acosta",
+            "documento": "1018",
+            "grupo": "B",
+            "nota": 4.3
+        },
+        {
+            "nombre": "Sebastián Pardo",
+            "documento": "1019",
+            "grupo": "A",
+            "nota": 3.1
+        },
+        {
+            "nombre": "Natalia Gil",
+            "documento": "1020",
+            "grupo": "C",
+            "nota": 4.8
+        },
+        {
+            "nombre": "Ricardo Fuentes",
+            "documento": "1021",
+            "grupo": "B",
+            "nota": 2.7
+        },
+        {
+            "nombre": "Fernanda Silva",
+            "documento": "1022",
+            "grupo": "A",
+            "nota": 3.4
+        },
+        {
+            "nombre": "Tomás Cruz",
+            "documento": "1023",
+            "grupo": "C",
+            "nota": 1.9
+        },
+        {
+            "nombre": "Isabela Cárdenas",
+            "documento": "1024",
+            "grupo": "B",
+            "nota": 4.6
+        },
+        {
+            "nombre": "Mateo Beltrán",
+            "documento": "1025",
+            "grupo": "A",
+            "nota": 4.0
+        },
+        {
+            "nombre": "Gabriela Lozano",
+            "documento": "1026",
+            "grupo": "C",
+            "nota": 3.7
+        },
+        {
+            "nombre": "Esteban Niño",
+            "documento": "1027",
+            "grupo": "B",
+            "nota": 4.2
+        },
+        {
+            "nombre": "Karol Rivera",
+            "documento": "1028",
+            "grupo": "A",
+            "nota": 2.6
+        },
+        {
+            "nombre": "Óscar Álvarez",
+            "documento": "1029",
+            "grupo": "C",
+            "nota": 3.3
+        },
+        {
+            "nombre": "Manuela Prieto",
+            "documento": "1030",
+            "grupo": "B",
+            "nota": 4.9
+        }
+    ],
+    "docentes": [
+        {
+            "nombre": "Ana María Torres",
+            "documento": "2001",
+            "asignatura": "Matemáticas"
+        },
+        {
+            "nombre": "Julián Esteban Rojas",
+            "documento": "2002",
+            "asignatura": "Ciencias Sociales"
+        },
+        {
+            "nombre": "Carolina Pérez López",
+            "documento": "2003",
+            "asignatura": "Inglés"
+        }
+    ]
+}
